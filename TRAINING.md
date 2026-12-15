@@ -140,10 +140,4 @@ Because no seed is fixed, a retrained model will differ slightly from the releas
 
 Whole-brain inference with the released weights follows the same preprocessing (Sections 3–5), with the stored training scalers and no retraining. See the [README](README.md) for the end-to-end pipeline and the demo.
 
-## Citation
 
-If you use ARGO<sub>net</sub> or this training recipe, please cite:
-
-> Doda B., Marinozzi F., Bini F. *ARGOnet for Lightweight Angular Super-Resolution of Fiber Orientation Distributions from 12-Direction dMRI.* NeuroImage, Technical Note (DOI to be added upon publication).
-
-Code and model record: Zenodo, [10.5281/zenodo.20745034](https://doi.org/10.5281/zenodo.20745034).
